@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<recordmanagement xmlns="https://www.example.com/record"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="https://www.example.com/record recordmanagementCatabas.xsd">
+
+  <StudentID>2026-54321</StudentID>
+  <Name>Maria Clara</Name>
+  <Age>21</Age>
+  <Course>BS Computer Science</Course>
+  <YearLevel>3</YearLevel>
+  <Email>maria.clara@example.com</Email>
+  <EnrolledStatus>true</EnrolledStatus>
+
+</recordmanagement>

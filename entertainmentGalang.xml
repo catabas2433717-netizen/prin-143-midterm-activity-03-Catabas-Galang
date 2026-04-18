@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<entertainment xmlns="https://www.example.com/entertainment"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="https://www.example.com/entertainment entertainmentCatabas.xsd">
+
+  <duration>120 minutes</duration>
+  <genre>Action</genre>
+  <rating>PG-13</rating>
+  <releaseYear>2015</releaseYear>
+  <title>Mad Max Fury Road</title>
+
+</entertainment>

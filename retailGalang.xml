@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<retailCatabas xmlns="https://www.example.com/retail"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="https://www.example.com/retail retailCatabas.xsd">
+
+  <batchNumber>54321</batchNumber>
+  <brandName>Dove</brandName>
+  <category>Soap</category>
+  <expiry>2026-06-30</expiry>
+  <price>75.50</price>
+
+</retailCatabas>

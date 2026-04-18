@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<bankingFinancialRecords xmlns="https://www.example.com/banking"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="https://www.example.com/banking bankingFinancialRecordGalang.xsd">
+
+  <accountNumber>1122334455</accountNumber>
+  <amount>1500.75</amount>
+  <date>2024-06-15</date>
+  <status>Completed</status>
+  <transactionID>TXN112233</transactionID>
+  <transactionType>Deposit</transactionType>
+
+</bankingFinancialRecords>

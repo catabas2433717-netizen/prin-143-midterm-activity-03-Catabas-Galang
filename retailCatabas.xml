@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<retail xmlns="https://www.example.com/retail"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="https://www.example.com/retail retailGalang.xsd">
+
+  <batchNumber>67890</batchNumber>
+  <brandName>Pantene</brandName>
+  <category>Shampoo</category>
+  <expiry>2026-09-15</expiry>
+  <price>120.50</price>
+
+</retail>

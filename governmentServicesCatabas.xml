@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<governmentServices xmlns="https://www.example.com/government"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="https://www.example.com/government governmentServicesGalang.xsd">
+
+  <age>40</age>
+  <campaignSlogan>Better Future Ahead</campaignSlogan>
+  <name>Pedro Reyes</name>
+  <politicalParty>Independent</politicalParty>
+  <positionRunningFor>Mayor</positionRunningFor>
+  <yearsOfExperience>10</yearsOfExperience>
+
+</governmentServices>

@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<bankingFinancialRecordsCatabas xmlns="https://www.example.com/banking"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="https://www.example.com/banking bankingFinancialRecordCatabas.xsd">
+
+  <accountNumber>9876543210</accountNumber>
+  <amount>2500.50</amount>
+  <date>2024-05-10</date>
+  <status>Completed</status>
+  <transactionID>TXN987654</transactionID>
+  <transactionType>Deposit</transactionType>
+
+</bankingFinancialRecordsCatabas>

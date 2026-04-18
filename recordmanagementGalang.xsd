@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+  targetNamespace="https://www.example.com/record"
+  xmlns="https://www.example.com/record"
+  elementFormDefault="qualified">
+
+  <xs:element name="recordmanagement">
+    <xs:complexType>
+      <xs:sequence>
+
+        <xs:element name="StudentID" type="xs:string"/>
+        <xs:element name="Name" type="xs:string"/>
+        <xs:element name="Age" type="xs:integer"/>
+        <xs:element name="Course" type="xs:string"/>
+        <xs:element name="YearLevel" type="xs:integer"/>
+        <xs:element name="Email" type="xs:string"/>
+        <xs:element name="EnrolledStatus" type="xs:boolean"/>
+
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+
+</xs:schema>

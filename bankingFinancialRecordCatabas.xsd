@@ -1,0 +1,61 @@
+<?xml version="1.0"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+  targetNamespace="https://www.example.com/banking"
+  xmlns="https://www.example.com/banking"
+  elementFormDefault="qualified">
+
+  <xs:element name="bankingFinancialRecordsCatabas">
+    <xs:complexType>
+      <xs:sequence>
+
+        <xs:element name="accountNumber">
+          <xs:simpleType>
+            <xs:restriction base="xs:string">
+              <xs:length value="10"/>
+            </xs:restriction>
+          </xs:simpleType>
+        </xs:element>
+
+        <xs:element name="amount">
+          <xs:simpleType>
+            <xs:restriction base="xs:decimal">
+              <xs:minInclusive value="0.00"/>
+            </xs:restriction>
+          </xs:simpleType>
+        </xs:element>
+
+        <xs:element name="date" type="xs:date"/>
+
+        <xs:element name="status">
+          <xs:simpleType>
+            <xs:restriction base="xs:string">
+              <xs:enumeration value="Completed"/>
+              <xs:enumeration value="Pending"/>
+              <xs:enumeration value="Failed"/>
+            </xs:restriction>
+          </xs:simpleType>
+        </xs:element>
+
+        <xs:element name="transactionID">
+          <xs:simpleType>
+            <xs:restriction base="xs:string">
+              <xs:pattern value="TXN[0-9]+"/>
+            </xs:restriction>
+          </xs:simpleType>
+        </xs:element>
+
+        <xs:element name="transactionType">
+          <xs:simpleType>
+            <xs:restriction base="xs:string">
+              <xs:enumeration value="Deposit"/>
+              <xs:enumeration value="Withdrawal"/>
+              <xs:enumeration value="Transfer"/>
+            </xs:restriction>
+          </xs:simpleType>
+        </xs:element>
+
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+
+</xs:schema>

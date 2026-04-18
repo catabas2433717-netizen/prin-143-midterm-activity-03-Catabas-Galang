@@ -1,0 +1,69 @@
+<?xml version="1.0"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+  targetNamespace="https://www.example.com/government"
+  xmlns="https://www.example.com/government"
+  elementFormDefault="qualified">
+
+  <xs:element name="governmentServicesCatabas">
+    <xs:complexType>
+      <xs:sequence>
+
+        <xs:element name="age">
+          <xs:simpleType>
+            <xs:restriction base="xs:integer">
+              <xs:minInclusive value="18"/>
+              <xs:maxInclusive value="100"/>
+            </xs:restriction>
+          </xs:simpleType>
+        </xs:element>
+
+        <xs:element name="campaignSlogan">
+          <xs:simpleType>
+            <xs:restriction base="xs:string">
+              <xs:maxLength value="100"/>
+            </xs:restriction>
+          </xs:simpleType>
+        </xs:element>
+
+        <xs:element name="name">
+          <xs:simpleType>
+            <xs:restriction base="xs:string">
+              <xs:maxLength value="50"/>
+            </xs:restriction>
+          </xs:simpleType>
+        </xs:element>
+
+        <xs:element name="politicalParty">
+          <xs:simpleType>
+            <xs:restriction base="xs:string">
+              <xs:enumeration value="Democratic Party"/>
+              <xs:enumeration value="Republican Party"/>
+              <xs:enumeration value="Independent"/>
+            </xs:restriction>
+          </xs:simpleType>
+        </xs:element>
+
+        <xs:element name="positionRunningFor">
+          <xs:simpleType>
+            <xs:restriction base="xs:string">
+              <xs:enumeration value="Mayor"/>
+              <xs:enumeration value="Governor"/>
+              <xs:enumeration value="Senator"/>
+            </xs:restriction>
+          </xs:simpleType>
+        </xs:element>
+
+        <xs:element name="yearsOfExperience">
+          <xs:simpleType>
+            <xs:restriction base="xs:integer">
+              <xs:minInclusive value="0"/>
+              <xs:maxInclusive value="60"/>
+            </xs:restriction>
+          </xs:simpleType>
+        </xs:element>
+
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+
+</xs:schema>

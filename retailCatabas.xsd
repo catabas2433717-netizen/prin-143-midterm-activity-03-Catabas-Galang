@@ -1,0 +1,51 @@
+<?xml version="1.0"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+  targetNamespace="https://www.example.com/retail"
+  xmlns="https://www.example.com/retail"
+  elementFormDefault="qualified">
+
+  <xs:element name="retailCatabas">
+    <xs:complexType>
+      <xs:sequence>
+
+        <xs:element name="batchNumber">
+          <xs:simpleType>
+            <xs:restriction base="xs:integer">
+              <xs:minInclusive value="1"/>
+            </xs:restriction>
+          </xs:simpleType>
+        </xs:element>
+
+        <xs:element name="brandName">
+          <xs:simpleType>
+            <xs:restriction base="xs:string">
+              <xs:maxLength value="50"/>
+            </xs:restriction>
+          </xs:simpleType>
+        </xs:element>
+
+        <xs:element name="category">
+          <xs:simpleType>
+            <xs:restriction base="xs:string">
+              <xs:enumeration value="Toothpaste"/>
+              <xs:enumeration value="Soap"/>
+              <xs:enumeration value="Shampoo"/>
+            </xs:restriction>
+          </xs:simpleType>
+        </xs:element>
+
+        <xs:element name="expiry" type="xs:date"/>
+
+        <xs:element name="price">
+          <xs:simpleType>
+            <xs:restriction base="xs:decimal">
+              <xs:minInclusive value="0.0"/>
+            </xs:restriction>
+          </xs:simpleType>
+        </xs:element>
+
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+
+</xs:schema>

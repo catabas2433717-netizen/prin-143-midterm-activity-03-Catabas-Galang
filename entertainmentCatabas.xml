@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<entertainment xmlns="https://www.example.com/entertainment"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="https://www.example.com/entertainment entertainmentGalang.xsd">
+
+  <duration>130 minutes</duration>
+  <genre>Drama</genre>
+  <rating>PG</rating>
+  <releaseYear>2018</releaseYear>
+  <title>The Greatest Showman</title>
+
+</entertainment>

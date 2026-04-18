@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+  targetNamespace="https://www.example.com/government"
+  xmlns="https://www.example.com/government"
+  elementFormDefault="qualified">
+
+  <xs:element name="governmentServices">
+    <xs:complexType>
+      <xs:sequence>
+
+        <xs:element name="age" type="xs:integer"/>
+        <xs:element name="campaignSlogan" type="xs:string"/>
+        <xs:element name="name" type="xs:string"/>
+        <xs:element name="politicalParty" type="xs:string"/>
+        <xs:element name="positionRunningFor" type="xs:string"/>
+        <xs:element name="yearsOfExperience" type="xs:integer"/>
+
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+
+</xs:schema>
